@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>NDDA — Национальный центр экспертизы ЛС и МИ (редизайн главной)</title>
+  <meta name="description" content="Единое окно NDDA: экспертиза ЛС и МИ, порталы и реестры, online-сервисы, объявления для заявителей, новости, видеоинструкции и контакты.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar__row">
+      <div class="topbar__contacts">
+        <span class="tag">Call-центр: <strong>+7 (7172) 235 135</strong></span>
+        <span class="divider">|</span>
+        <span class="tag">Телефон доверия: <strong>+7 (7172) 235 131</strong></span>
+        <span class="divider hide-sm">|</span>
+        <a class="tag hide-sm" href="mailto:farm@dari.kz">farm@dari.kz</a>
+      </div>
+      <div class="topbar__lang">
+        <button class="lang active" data-lang="ru" aria-pressed="true">RU</button>
+        <button class="lang" data-lang="kz" aria-pressed="false">KZ</button>
+        <button class="lang" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="/" aria-label="NDDA — на главную">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__title">NDDA</span>
+      </a>
+
+      <nav class="nav" aria-label="Главная навигация">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="mainmenu">
+          <span class="sr-only">Меню</span>
+          <div class="hamburger" aria-hidden="true"></div>
+        </button>
+        <ul id="mainmenu" class="nav__list">
+          <li><a href="#portals">Порталы</a></li>
+          <li><a href="#online">Online сервисы</a></li>
+          <li><a href="#ann">Объявления</a></li>
+          <li><a href="#news">Новости</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+          <li><a class="btn btn--ghost" href="https://www.ndda.kz/kabinet-dari" target="_blank" rel="noopener">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <h1>NDDA — единое окно по ЛС и МИ</h1>
+        <p class="lead">
+          Экспертиза, оценка качества, инспекции GxP/ЕАЭС, фармаконадзор, референтные цены, видеоинструкции и ответы на вопросы — всё на одном сайте.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#online">К online-сервисам</a>
+          <a class="btn btn--soft" href="#portals">Порталы и реестры</a>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="orb orb--lg"></div>
+        <div class="orb orb--md"></div>
+        <div class="orb orb--sm"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portals & registers -->
+  <section id="portals" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Порталы и реестры</h2>
+        <p class="muted">Быстрые переходы в официальные сервисы</p>
+      </div>
+      <div class="cards cards--portals">
+        <a class="card portal" href="https://expertise.ndda.kz" target="_blank" rel="noopener">
+          <h3>Портал «Экспертиза»</h3><p>Подача заявлений и договоров, видеоинструкции.</p>
+        </a>
+        <a class="card portal" href="https://register.ndda.kz" target="_blank" rel="noopener">
+          <h3>Госреестр ЛС</h3><p>Официальная база зарегистрированных ЛС.</p>
+        </a>
+        <a class="card portal" href="https://obk.ndda.kz" target="_blank" rel="noopener">
+          <h3>Оценка качества</h3><p>Заявки и договоры на лабораторные испытания.</p>
+        </a>
+        <a class="card portal" href="https://cena.dari.kz" target="_blank" rel="noopener">
+          <h3>Референтные цены</h3><p>Регистрация и перерегистрация цен на ЛС.</p>
+        </a>
+        <a class="card portal" href="https://www.ndda.kz/pages/videoinstruktsii_1663560345" target="_blank" rel="noopener">
+          <h3>Видеоинструкции</h3><p>Подробные гайды по порталам и процедурам.</p>
+        </a>
+        <a class="card portal" href="https://www.ndda.kz/mainpage/ls" target="_blank" rel="noopener">
+          <h3>Лекарственные средства</h3><p>Все разделы для заявителей по ЛС.</p>
+        </a>
+        <a class="card portal" href="https://www.ndda.kz/mainpage/mi" target="_blank" rel="noopener">
+          <h3>Медицинские изделия</h3><p>Все разделы для заявителей по МИ.</p>
+        </a>
+        <a class="card portal" href="https://www.ndda.kz/pages/gosudarstvennaya-usluga_1621165668" target="_blank" rel="noopener">
+          <h3>Государственная услуга</h3><p>Формы, перечни, требования по ЛС и МИ.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Online services (tabs) -->
+  <section id="online" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Online сервисы</h2>
+        <p class="muted">Собраны ключевые действия и инструкции</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Online сервисы">
+        <button class="tab is-active" data-tab="common" role="tab" aria-selected="true">Общие</button>
+        <button class="tab" data-tab="ls" role="tab" aria-selected="false">По ЛС</button>
+        <button class="tab" data-tab="mi" role="tab" aria-selected="false">По МИ</button>
+        <button class="tab" data-tab="cards" role="tab" aria-selected="false">Карты-сообщения</button>
+        <button class="tab" data-tab="nonconf" role="tab" aria-selected="false">Несоответствия</button>
+        <button class="tab" data-tab="faq" role="tab" aria-selected="false">Вопросы и ответы</button>
+      </div>
+
+      <!-- Общие -->
+      <div id="panel-common" class="tabpanel is-active" role="tabpanel">
+        <div class="cards cards--grid3">
+          <a class="card card--link" href="https://www.ndda.kz/pages/gosudarstvennaya-usluga_1621165668" target="_blank" rel="noopener">
+            <h3>Государственная услуга</h3><p>Выдача заключения о безопасности, качестве и эффективности (ЛС и МИ).</p>
+          </a>
+          <a class="card card--link" href="https://www.ndda.kz/kabinet-dari" target="_blank" rel="noopener">
+            <h3>Личный кабинет</h3><p>Подача, статус, документы — в одной системе.</p>
+          </a>
+          <a class="card card--link" href="https://www.ndda.kz/pages/videoinstruktsii_1663560345" target="_blank" rel="noopener">
+            <h3>Видеоинструкции</h3><p>Подробные пошаговые ролики по процессам.</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- ЛС -->
+      <div id="panel-ls" class="tabpanel" role="tabpanel" hidden>
+        <div class="cards cards--grid3">
+          <a class="card card--link" href="https://www.ndda.kz/mainpage/ls" target="_blank" rel="noopener">
+            <h3>Единый раздел по ЛС</h3><p>Экспертиза, КИ, инспекции, ЕАЭС, цены, фармаконадзор и др.</p>
+          </a>
+          <a class="card card--link" href="https://www.ndda.kz/pages/podacha-zayavki-na-otsenku-kachestva-osnovnye-trebovaniya-i-chastye-oshibki_1744970226" target="_blank" rel="noopener">
+            <h3>Подача заявки на оценку качества</h3><p>Основные требования и частые ошибки.</p>
+          </a>
+          <a class="card card--link" href="https://www.ndda.kz/pages/na-chto-obrashchat-vnimanie-pri-podache-zayavki-na-otsenku-kachestva-lekarstv-i-medizdelii_1692095337" target="_blank" rel="noopener">
+            <h3>На что обратить внимание при подаче заявки</h3><p>Практические рекомендации заявителям.</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- МИ -->
+      <div id="panel-mi" class="tabpanel" role="tabpanel" hidden>
+        <div class="cards cards--grid3">
+          <a class="card card--link" href="https://www.ndda.kz/mainpage/mi" target="_blank" rel="noopener">
+            <h3>Единый раздел по МИ</h3><p>Экспертиза, ОТХ/КТО, инспекции ЕАЭС, качество и др.</p>
+          </a>
+          <a class="card card--link" href="https://www.ndda.kz/pages/na-chto-obrashchat-vnimanie-pri-provedenii-otkh-i-kto-meditsinskikh-izdelii_1701163443" target="_blank" rel="noopener">
+            <h3>ОТХ и КТО</h3><p>На что обращать внимание при подаче заявления (МИ).</p>
+          </a>
+          <a class="card card--link" href="https://www.ndda.kz/pages/algoritm-inspektirovaniya-proizvodstva-meditsinskikh-izdelii-v-ramkakh-trebovanii-eaes_1755235064" target="_blank" rel="noopener">
+            <h3>Инспекция МИ по требованиям ЕАЭС</h3><p>Алгоритм инспектирования производства МИ.</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- Карты-сообщения -->
+      <div id="panel-cards" class="tabpanel" role="tabpanel" hidden>
+        <div class="cards cards--grid3">
+          <a class="card card--link" href="https://www.ndda.kz/upload/dari.kz/PharmNadzor/yellow/algoritm.pdf" target="_blank" rel="noopener">
+            <h3>Алгоритм заполнения карты-сообщения</h3><p>Пошаговая инструкция по отправке.</p>
+          </a>
+          <a class="card card--link" href="https://www.ndda.kz/pages/chto-i-kak-soobshchat-o-vyyavlennom-sluchae-podozrevaemogo-pobochnogo-deistviya-ls_1497347849" target="_blank" rel="noopener">
+            <h3>Что и как сообщать</h3><p>Сроки и перечень необходимых документов.</p>
+          </a>
+          <a class="card card--link" href="https://www.ndda.kz/pages/pochemu-vazhno-soobshchat-o-pobochnykh-reaktsiyakh-na-lekarstva_1666773914" target="_blank" rel="noopener">
+            <h3>Почему важно сообщать</h3><p>Разъяснения для пациентов и врачей.</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- Несоответствия -->
+      <div id="panel-nonconf" class="tabpanel" role="tabpanel" hidden>
+        <div class="cards cards--grid3">
+          <a class="card card--link" href="https://www.ndda.kz/pages/analiz-nesootvetstvii-sistem-farmakonadzora-derzhatelei-registratsionnykh-udostoverenii-lekarstvennykh-sredstv-zaregistrirovannykh-v-kazakhstane-trebovaniyam-gvp_1677664017" target="_blank" rel="noopener">
+            <h3>Анализ несоответствий системы фармаконадзора</h3><p>Типовые ошибки и рекомендации по GVP.</p>
+          </a>
+          <a class="card card--link" href="https://www.ndda.kz/special/news/ndda22212soa_1721978408" target="_blank" rel="noopener">
+            <h3>Отбор с рынка: разъяснения</h3><p>Цели, перечни и размещение в «Online сервисы».</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- Вопросы и ответы -->
+      <div id="panel-faq" class="tabpanel" role="tabpanel" hidden>
+        <div class="cards cards--grid3">
+          <a class="card card--link" href="https://www.ndda.kz/category/vopros_otvet_klin_isl" target="_blank" rel="noopener">
+            <h3>FAQ: Клинические исследования</h3><p>Подборка частых вопросов и ответов.</p>
+          </a>
+          <a class="card card--link" href="https://www.ndda.kz/category/vopros_otvet_inspekciya" target="_blank" rel="noopener">
+            <h3>FAQ: Инспекции</h3><p>Процессы, алгоритмы и сроки.</p>
+          </a>
+          <a class="card card--link" href="https://www.ndda.kz/category/vopros_otvet_expertise_mi" target="_blank" rel="noopener">
+            <h3>FAQ: Экспертиза МИ</h3><p>Этапы и регламент экспертизы МИ.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Announcements -->
+  <section id="ann" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Объявления для заявителей</h2>
+        <a class="muted" href="https://www.ndda.kz/rightnews/archive?sefname=novosti_farmacii" target="_blank" rel="noopener">Смотреть архив</a>
+      </div>
+      <ul class="announce" id="announceList" aria-live="polite">
+        <!-- наполняется скриптом из массива ANNOUNCEMENTS -->
+      </ul>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Новости</h2>
+        <a class="muted" href="https://www.ndda.kz/pages/archive?sefname=novosti" target="_blank" rel="noopener">Все новости</a>
+      </div>
+      <div class="cards cards--grid3" id="newsGrid">
+        <!-- наполняется скриптом из массива NEWS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Callouts -->
+  <section class="section">
+    <div class="container callouts">
+      <a class="callout" href="https://www.ndda.kz/category/ocentre" target="_blank" rel="noopener">
+        <div class="callout__title">Научно-образовательный центр (НОЦ)</div>
+        <div class="callout__text">Обучающие мероприятия, тематические планы, контакты.</div>
+      </a>
+      <a class="callout" href="https://www.ndda.kz/category/gos_farm_rk" target="_blank" rel="noopener">
+        <div class="callout__title">Государственная фармакопея РК</div>
+        <div class="callout__text">Публикации, приказы и обсуждения.</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contacts -->
+  <section id="contacts" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Контакты</h2>
+        <p class="muted">Официальные каналы связи и адрес</p>
+      </div>
+      <div class="contacts">
+        <div class="contacts__col">
+          <h3>Единый call-центр</h3>
+          <p><a href="tel:+77172235135">+7 (7172) 235 135</a></p>
+
+          <h3>Электронная почта</h3>
+          <ul class="list">
+            <li><a href="mailto:farm@dari.kz">farm@dari.kz</a> — официальные обращения/СМИ</li>
+            <li><a href="mailto:dogovor@dari.kz">dogovor@dari.kz</a> — договоры</li>
+            <li><a href="mailto:portal@dari.kz">portal@dari.kz</a> — техподдержка порталов</li>
+          </ul>
+        </div>
+        <div class="contacts__col">
+          <h3>Адрес</h3>
+          <p>Астана, ул. А. Иманова, 13 (БЦ «Нурсаулет 2»)</p>
+          <p><a href="https://2gis.kz/astana/firm/70000001031726329" target="_blank" rel="noopener">Открыть в 2GIS</a></p>
+          <h3>График</h3>
+          <p>Пн–Пт: 08:00–17:30</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__row">
+      <div class="footer__brand">
+        <span class="logo__mark"></span>
+        <strong>РГП на ПХВ «НЦЭЛС и МИ»</strong>
+        <div class="muted">Министерство здравоохранения РК</div>
+      </div>
+      <nav class="footer__nav">
+        <a href="#portals">Порталы</a>
+        <a href="#online">Online сервисы</a>
+        <a href="#news">Новости</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="footer__copy">© 2025 NDDA. Все права защищены.</div>
+    </div>
+  </footer>
+
+  <script src="assets/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Медицинские изделия — NDDA (редизайн страницы)</title>
+  <meta name="description" content="Медицинские изделия: мониторинг безопасности, КИ, инспекции, экспертиза (нац/ЕАЭС), ценообразование, перевод, консультации, прейскурант, ОТХ/КТО, оценка качества.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar__row">
+      <div class="topbar__contacts">
+        <span class="tag">Call-центр: <strong>+7 (7172) 235 135</strong></span>
+        <span class="divider">|</span>
+        <span class="tag">Телефон доверия: <strong>+7 (7172) 235 131</strong></span>
+        <span class="divider hide-sm">|</span>
+        <a class="tag hide-sm" href="mailto:farm@dari.kz">farm@dari.kz</a>
+      </div>
+      <div class="topbar__lang">
+        <button class="lang active" data-lang="ru" aria-pressed="true">RU</button>
+        <button class="lang" data-lang="kz" aria-pressed="false">KZ</button>
+        <button class="lang" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="/">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__title">NDDA</span>
+      </a>
+      <nav class="nav" aria-label="Главная навигация">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="mainmenu">
+          <span class="sr-only">Меню</span>
+          <div class="hamburger" aria-hidden="true"></div>
+        </button>
+        <ul id="mainmenu" class="nav__list">
+          <li><a href="/">Главная</a></li>
+          <li><a href="#sections">Разделы</a></li>
+          <li><a href="#docs">Документы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+          <li><a class="btn btn--ghost" href="https://www.ndda.kz/kabinet-dari" target="_blank" rel="noopener">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Хлебные крошки -->
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="https://www.ndda.kz" target="_blank" rel="noopener">Главная</a>
+      <span aria-hidden="true">/</span>
+      <strong>Медицинские изделия</strong>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <h1>Медицинские изделия</h1>
+        <p class="lead">
+          Единая точка входа по МИ: мониторинг безопасности, экспертиза (нац/ЕАЭС), клинические исследования,
+          инспекции, референтное ценообразование, перевод, консультации, прейскурант, ОТХ/КТО и оценка качества.
+        </p>
+        <div class="hero__actions">
+          <a href="#sections" class="btn btn--primary">К разделам</a>
+          <button class="btn btn--soft" id="openSearch">Найти услугу</button>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="orb orb--lg"></div>
+        <div class="orb orb--md"></div>
+        <div class="orb orb--sm"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Краткое определение -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="def">
+        <h2 class="def__title">Что такое медицинские изделия</h2>
+        <p class="def__text">
+          Медицинские изделия охватывают изделия медназначения и медтехнику (включая in&nbsp;vitro), применяемые для
+          оказания медицинской помощи и диагностики — отдельно либо в комбинации, вместе с необходимыми принадлежностями и ПО. Ключевой признак — соответствие назначению и характеристикам производителя. <span class="muted">(лаконично по NDDA)</span>
+        </p>
+        <a class="def__src" href="https://www.ndda.kz/mainpage/mi" target="_blank" rel="noopener">Источник NDDA</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Фильтр -->
+  <section class="section section--sticky">
+    <div class="container filter">
+      <input id="filterInput" type="text" placeholder="Фильтр: «инспекция», «ЕАЭС», «цены», «качество», «ОТХ»…" />
+      <div class="filter__tags" role="tablist">
+        <button class="tag is-active" data-tag="all" role="tab" aria-selected="true">Все</button>
+        <button class="tag" data-tag="мониторинг" role="tab">Мониторинг</button>
+        <button class="tag" data-tag="ки" role="tab">КИ</button>
+        <button class="tag" data-tag="инспекция" role="tab">Инспекция</button>
+        <button class="tag" data-tag="экспертиза" role="tab">Экспертиза</button>
+        <button class="tag" data-tag="еаэс" role="tab">ЕАЭС</button>
+        <button class="tag" data-tag="цены" role="tab">Цены</button>
+        <button class="tag" data-tag="перевод" role="tab">Перевод</button>
+        <button class="tag" data-tag="консультации" role="tab">Консультации</button>
+        <button class="tag" data-tag="отх" role="tab">ОТХ/КТО</button>
+        <button class="tag" data-tag="качество" role="tab">Качество</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Разделы МИ -->
+  <section id="sections" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Все направления по МИ</h2>
+        <p class="muted">Краткие описания + прямые ссылки</p>
+      </div>
+
+      <div class="cards cards--grid3" id="cardsGrid">
+        <!-- Мониторинг безопасности МИ -->
+        <a class="card card--link" data-tags="мониторинг безопасность" href="https://www.ndda.kz/category/monitoring_bezopasnosti_med_izdelii" target="_blank" rel="noopener">
+          <h3>Мониторинг безопасности МИ</h3>
+          <p>Выявление и предупреждение инцидентов, связанные с применением изделий; разделы для держателей РУ и специалистов.</p>
+          <span class="pill">Мониторинг</span>
+        </a>
+
+        <!-- КИ (экспертиза материалов) -->
+        <a class="card card--link" data-tags="ки экспертиза" href="https://www.ndda.kz/category/ekspertiza_materialov_klinicheskih_issledovanii_med_izdelii" target="_blank" rel="noopener">
+          <h3>Клинические исследования (материалы)</h3>
+          <p>Экспертиза материалов КИ по национальной процедуре и ЕАЭС; договор, сроки, перечень документов.</p>
+          <span class="pill">КИ</span>
+        </a>
+
+        <!-- Инспекция -->
+        <a class="card card--link" data-tags="инспекция" href="https://www.ndda.kz/category/inspekciya_mi" target="_blank" rel="noopener">
+          <h3>Инспекция</h3>
+          <p>Первичные, плановые и внеплановые инспектирования производства; формы, НПА и FAQ, возможен дистанционный формат.</p>
+          <span class="pill">Инспекция</span>
+        </a>
+
+        <!-- Экспертиза МИ (нац) -->
+        <a class="card card--link" data-tags="экспертиза" href="https://www.ndda.kz/category/ekspertiza_medicinskogo_naznacheniya_i_med_tehniki" target="_blank" rel="noopener">
+          <h3>Экспертиза МИ (РК)</h3>
+          <p>Комплексная оценка безопасности/качества/эффективности, включая лабораторные испытания; договор на портале.</p>
+          <span class="pill">Экспертиза</span>
+        </a>
+
+        <!-- Экспертиза МИ ЕАЭС -->
+        <a class="card card--link" data-tags="еаэс экспертиза" href="https://www.ndda.kz/category/ekspertiza_med_izdelii_eaes" target="_blank" rel="noopener">
+          <h3>Экспертиза МИ ЕАЭС</h3>
+          <p>Регистрация по правилам ЕАЭС; ссылка на правовой портал ЕЭК.</p>
+          <span class="pill">ЕАЭС</span>
+        </a>
+
+        <!-- Ценообразование МИ -->
+        <a class="card card--link" data-tags="цены ценообразование" href="https://www.ndda.kz/category/cenoobrazovanie_mi" target="_blank" rel="noopener">
+          <h3>Ценообразование</h3>
+          <p>Референтные цены в рамках ГОБМП/ОСМС; регистрация цен (ИМН), анализ цен медтехники, сроки до ~60 дней.</p>
+          <span class="pill">Цены</span>
+        </a>
+
+        <!-- Консультационные услуги -->
+        <a class="card card--link" data-tags="консультации" href="https://www.ndda.kz/category/konsultacionnye_uslugi_mi" target="_blank" rel="noopener">
+          <h3>Консультационные услуги</h3>
+          <p>Предрегистрационные консультации, договор через портал; регламентированные сроки для РК и ЕАЭС.</p>
+          <span class="pill">Консультации</span>
+        </a>
+
+        <!-- Перевод инструкций -->
+        <a class="card card--link" data-tags="перевод" href="https://www.ndda.kz/category/perevod_instrukcii_na_gos_mi" target="_blank" rel="noopener">
+          <h3>Перевод инструкций (гос. язык)</h3>
+          <p>Проверка соответствия перевода ИМП/ОХЛП и макетов упаковок; прейскурант и договор на портале.</p>
+          <span class="pill">Перевод</span>
+        </a>
+
+        <!-- Прейскурант -->
+        <a class="card card--link" data-tags="цены прейскурант" href="https://www.ndda.kz/category/preiskurant_cen_mi" target="_blank" rel="noopener">
+          <h3>Прейскурант цен</h3>
+          <p>Актуальные прейскуранты на экспертизу, инспекции (в т.ч. ЕАЭС), перевод, обучение и др. — со скачиванием.</p>
+          <span class="pill">Цены</span>
+        </a>
+
+        <!-- Экспертиза ОТХ и КТО -->
+        <a class="card card--link" data-tags="отх экспертиза кто" href="https://www.ndda.kz/category/eotth_mi" target="_blank" rel="noopener">
+          <h3>Экспертиза ОТХ и КТО</h3>
+          <p>Экспертная оценка оптимальных тех. характеристик и клинико-тех. обоснования для оснащения медорганизаций.</p>
+          <span class="pill">ОТХ/КТО</span>
+        </a>
+
+        <!-- Оценка качества МИ -->
+        <a class="card card--link" data-tags="качество экспертиза" href="https://www.ndda.kz/category/obk_mi" target="_blank" rel="noopener">
+          <h3>Оценка качества МИ</h3>
+          <p>Определение соответствия качества данным РД; договор через obk.ndda.kz; предусмотрены испытания образцов.</p>
+          <span class="pill">Качество</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Документы и НПА -->
+  <section id="docs" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Документы и НПА</h2>
+        <p class="muted">Ключевые нормы, на которые ссылаются разделы</p>
+      </div>
+      <div class="docs">
+        <a class="doc" href="https://docs.eaeunion.org" target="_blank" rel="noopener">Правила регистрации МИ ЕАЭС (ЕЭК)</a>
+        <a class="doc" href="https://adilet.zan.kz/rus/docs/V2100002205" target="_blank" rel="noopener">Правила экспертизы ЛС и МИ (№ ҚР ДСМ-10, 27.01.2021)</a>
+        <a class="doc" href="https://adilet.zan.kz/rus/docs/V2000021896" target="_blank" rel="noopener">Правила фармаконадзора (№ ҚР ДСМ-320/2020)</a>
+        <a class="doc" href="https://adilet.zan.kz/rus/docs/V2000021820" target="_blank" rel="noopener">Правила оценки качества ЛС и МИ (№ ҚР ДСМ-282/2020)</a>
+        <a class="doc" href="https://adilet.zan.kz/rus/docs/V2000021823" target="_blank" rel="noopener">Правила инспекций МИ (№ ҚР ДСМ-315/2020)</a>
+        <a class="doc" href="https://adilet.zan.kz/rus/docs/V2000021787" target="_blank" rel="noopener">Регулирование предельных цен на ЛС и МИ (№ ҚР ДСМ-247/2020)</a>
+        <a class="doc" href="https://adilet.zan.kz/rus/docs/K2000000360" target="_blank" rel="noopener">Кодекс РК «О здоровье народа…» №360-VI</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contacts" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Контакты</h2>
+        <p class="muted">Оперативная связь с NDDA</p>
+      </div>
+      <div class="contacts">
+        <div class="contacts__col">
+          <h3>Call-центр</h3>
+          <p><a href="tel:+77172235135">+7 (7172) 235 135</a></p>
+          <h3>Телефон доверия</h3>
+          <p><a href="tel:+77172235131">+7 (7172) 235 131</a></p>
+          <h3>E-mail</h3>
+          <ul class="list">
+            <li><a href="mailto:farm@dari.kz">farm@dari.kz</a> — общие вопросы/СМИ</li>
+            <li><a href="mailto:portal@dari.kz">portal@dari.kz</a> — техподдержка порталов</li>
+          </ul>
+        </div>
+        <div class="contacts__col">
+          <h3>Адрес</h3>
+          <p>Астана, ул. А. Иманова, 13 (БЦ «Нурсаулет 2»)</p>
+          <h3>Часы работы</h3>
+          <p>Пн–Пт: 08:00–17:30</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__row">
+      <div class="footer__brand">
+        <span class="logo__mark"></span>
+        <strong>РГП на ПХВ «НЦЭЛС и МИ»</strong>
+        <div class="muted">Министерство здравоохранения РК</div>
+      </div>
+      <nav class="footer__nav">
+        <a href="#sections">Разделы</a>
+        <a href="#docs">Документы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="footer__copy">
+        © 2025 NDDA. Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Поиск (диалог) -->
+  <dialog id="searchDialog" class="search">
+    <form method="dialog" class="search__panel" role="search">
+      <input id="searchInput" type="text" class="search__input" placeholder="Найти: услугу, реестр, портал…" />
+      <div id="searchResults" class="search__results" role="listbox" aria-label="Результаты"></div>
+      <div class="search__actions">
+        <button class="btn btn--soft" value="cancel">Закрыть</button>
+        <button class="btn btn--primary" value="ok">Искать</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

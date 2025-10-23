@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roadmap: Visa Bot</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Icons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- html2canvas + jsPDF for export -->
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+
+  <style>
+    /* Subtle glassmorphism cards */
+    .glass {
+      background: rgba(255, 255, 255, 0.7);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+    .chip {
+      @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium border; 
+    }
+    .section-title {
+      @apply text-slate-800 text-xl md:text-2xl font-bold tracking-tight;
+    }
+    .kpi {
+      @apply text-2xl font-semibold text-slate-800;
+    }
+    .tag {
+      @apply text-[10px] px-2 py-0.5 rounded-full bg-slate-800/10 text-slate-600 uppercase tracking-wide;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-indigo-50 to-sky-50 text-slate-700 selection:bg-indigo-200/60">
+  <div class="max-w-6xl mx-auto p-4 md:p-8 space-y-6">
+    <!-- Header -->
+    <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900">
+          Дорожная карта проекта: Visa Bot
+        </h1>
+        <p class="text-sm text-slate-500 mt-1">Период: <span class="font-medium">10 августа 2025</span> — <span class="font-medium">9 октября 2025</span> (Asia/Almaty)</p>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button id="downloadChartBtn" class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-indigo-600 text-white shadow hover:bg-indigo-700 transition">
+          <i class='bx bx-image-alt text-lg'></i>Скачать график (PNG)
+        </button>
+        <button id="downloadPdfBtn" class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-slate-900 text-white shadow hover:bg-black transition">
+          <i class='bx bxs-file-pdf text-lg'></i>Экспорт страницы в PDF
+        </button>
+      </div>
+    </header>
+
+    <!-- KPI / Status cards -->
+    <section class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="glass rounded-2xl p-4 shadow">
+        <div class="tag">Статус (PL)</div>
+        <div class="kpi mt-2">Готово: Dev + Dry‑run</div>
+        <p class="text-sm text-slate-500 mt-1">Капча (API/ручная), формы, слоты, CLI.
+        </p>
+      </div>
+      <div class="glass rounded-2xl p-4 shadow">
+        <div class="tag">Статус (FR)</div>
+        <div class="kpi mt-2">В процессе</div>
+        <p class="text-sm text-slate-500 mt-1">Общие примитивы готовы, маппинг полей — WIP.</p>
+      </div>
+      <div class="glass rounded-2xl p-4 shadow">
+        <div class="tag">Среднее время прогона</div>
+        <div class="kpi mt-2" id="kpiDuration">≈ 2–3 мин</div>
+        <p class="text-sm text-slate-500 mt-1">Headful, с API капчей и soft‑wait.</p>
+      </div>
+      <div class="glass rounded-2xl p-4 shadow">
+        <div class="tag">Успешность dry‑run</div>
+        <div class="kpi mt-2">≥ 85%</div>
+        <p class="text-sm text-slate-500 mt-1">Без реального сабмита, стабильные селекторы.</p>
+      </div>
+    </section>
+
+    <!-- Chart -->
+    <section class="glass rounded-2xl p-6 shadow space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="section-title">График прогресса по неделям</h2>
+        <div class="flex items-center gap-2 text-xs">
+          <span class="chip border-indigo-300 text-indigo-700 bg-indigo-50">PL</span>
+          <span class="chip border-emerald-300 text-emerald-700 bg-emerald-50">FR</span>
+        </div>
+      </div>
+      <canvas id="progressChart" class="w-full"></canvas>
+      <p class="text-xs text-slate-500">Показатель: сумма закрытых задач/вех за неделю (условная единица).</p>
+    </section>
+
+    <!-- Roadmap Phases -->
+    <section class="space-y-4">
+      <h2 class="section-title">Фазы и ключевые результаты</h2>
+      <div class="grid lg:grid-cols-2 gap-4">
+        <!-- Left column -->
+        <div class="space-y-4">
+          <article class="glass rounded-2xl p-5 shadow">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-lg">Фаза 0 — Старт и архитектура</h3>
+              <span class="tag">10–16 авг</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside text-sm leading-6">
+              <li>Каркас <code>PolandBotService</code>, <code>VisaBot</code>, <code>PolandVisaDto</code></li>
+              <li>Интеграция <code>HttpService</code>, <code>ConfigService</code>, Puppeteer</li>
+              <li>Скелет <code>runBot()</code>, схема состояний, обработка ошибок</li>
+            </ul>
+          </article>
+          <article class="glass rounded-2xl p-5 shadow">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-lg">Фаза 1 — Капча и вход</h3>
+              <span class="tag">17–23 авг</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside text-sm leading-6">
+              <li>Съём капчи (dataURL → base64), сохранение <code>captcha.png</code></li>
+              <li>2Captcha API (отправка/поллинг) + ручной ввод через CLI</li>
+              <li>Автоввод решения и переход по «Dalej»</li>
+            </ul>
+          </article>
+          <article class="glass rounded-2xl p-5 shadow">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-lg">Фаза 2 — Select/Date/No‑slots</h3>
+              <span class="tag">24–31 авг</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside text-sm leading-6">
+              <li>Универсальный <code>selectMatOption</code>, режим <code>any:true</code></li>
+              <li>Детект «нет слотов» с исключением и скриншотом</li>
+              <li>Безопасное закрытие панелей и переходов</li>
+            </ul>
+          </article>
+          <article class="glass rounded-2xl p-5 shadow">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-lg">Фаза 3 — Заполнение форм</h3>
+              <span class="tag">01–07 сен</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside text-sm leading-6">
+              <li><code>fillTextInput</code>/<code>fillTextarea</code> по label/aria</li>
+              <li>Версии «в секции»: поиск через заголовок/expansion panel</li>
+              <li>Защита от hidden/disabled, ожидания видимости</li>
+            </ul>
+          </article>
+        </div>
+        <!-- Right column -->
+        <div class="space-y-4">
+          <article class="glass rounded-2xl p-5 shadow">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-lg">Фаза 4 — Радио/Чекбоксы/Мультивыбор</h3>
+              <span class="tag">08–13 сен</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside text-sm leading-6">
+              <li><code>selectRadioButton</code> по группе/опции</li>
+              <li><code>toggleCheckbox</code> и секционные варианты</li>
+              <li><code>selectMultipleMatOptions</code> и мультичекбоксы</li>
+            </ul>
+          </article>
+          <article class="glass rounded-2xl p-5 shadow">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-lg">Фаза 5 — Dev‑режим и CLI</h3>
+              <span class="tag">14–20 сен</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside text-sm leading-6">
+              <li>Одна сессия браузера, команды <code>fill/select/radio/...</code></li>
+              <li><code>pause/resume</code>, <code>screenshot</code>, <code>eval</code></li>
+              <li><code>executeDevCommand</code> для внешнего UI</li>
+            </ul>
+          </article>
+          <article class="glass rounded-2xl p-5 shadow">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-lg">Фаза 6 — Полный прогон & устойчивость</h3>
+              <span class="tag">21–30 сен</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside text-sm leading-6">
+              <li><code>runBotInSession</code> до формы (ФИО, даты, EU‑раздел)</li>
+              <li>Фоллбеки при отсутствии секций, закрытие панелей</li>
+              <li>Консистентные ожидания через <code>waitForFunction</code></li>
+            </ul>
+          </article>
+          <article class="glass rounded-2xl p-5 shadow">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-lg">Фаза 7–8 — FR‑ветка и текущее</h3>
+              <span class="tag">01–09 окт</span>
+            </div>
+            <ul class="mt-3 list-disc list-inside text-sm leading-6">
+              <li>Вынос общих примитивов для переиспользования</li>
+              <li>FR: маппинг полей/виджетов, smoke‑навигация (WIP)</li>
+              <li>Рефакторинг логов, таймаутов и секционных селекторов</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekly table -->
+    <section class="glass rounded-2xl p-6 shadow">
+      <h2 class="section-title mb-4">Календарь вех по неделям</h2>
+      <div class="overflow-x-auto">
+        <table class="min-w-full text-sm">
+          <thead>
+            <tr class="text-left text-slate-500">
+              <th class="py-2 pr-4">Неделя</th>
+              <th class="py-2 pr-4">Ключевой результат</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200/70">
+            <tr><td class="py-2 pr-4">11–17 авг</td><td class="py-2 pr-4">Каркас сервиса, конфиг, ошибки, логирование</td></tr>
+            <tr><td class="py-2 pr-4">18–24 авг</td><td class="py-2 pr-4">Капча: base64 → API/CLI, ввод, «Dalej»</td></tr>
+            <tr><td class="py-2 pr-4">25–31 авг</td><td class="py-2 pr-4">Selects, no‑slots, выбор даты</td></tr>
+            <tr><td class="py-2 pr-4">01–07 сен</td><td class="py-2 pr-4">Заполнение input/textarea (+ секции)</td></tr>
+            <tr><td class="py-2 pr-4">08–14 сен</td><td class="py-2 pr-4">Радио/чекбоксы/мультивыбор</td></tr>
+            <tr><td class="py-2 pr-4">15–21 сен</td><td class="py-2 pr-4">Dev‑режим, команды, pause/resume</td></tr>
+            <tr><td class="py-2 pr-4">22–28 сен</td><td class="py-2 pr-4">Полный проход и устойчивость</td></tr>
+            <tr><td class="py-2 pr-4">29 сен–05 окт</td><td class="py-2 pr-4">Общие примитивы → France</td></tr>
+            <tr><td class="py-2 pr-4">06–09 окт</td><td class="py-2 pr-4">Рефакторинг, статус‑срез, план работ</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Next 4 weeks -->
+    <section class="grid lg:grid-cols-2 gap-4">
+      <div class="glass rounded-2xl p-6 shadow">
+        <h2 class="section-title">План: ближайшие 4 недели</h2>
+        <ol class="mt-3 list-decimal list-inside text-sm leading-7">
+          <li><span class="font-semibold">Неделя 1 (10–16 окт):</span> вынос утилит в <code>@app/visabot-core</code>, health‑check, флаг <code>--dry-run</code> (CI ≥ 80% покрытия Poland‑flow)</li>
+          <li><span class="font-semibold">Неделя 2 (17–23 окт):</span> France капча/навигация, feature‑flags <code>COUNTRY</code>/<code>CAPTCHA_MODE</code></li>
+          <li><span class="font-semibold">Неделя 3 (24–30 окт):</span> smart‑waiters, трассировка <code>traceId</code>, среднее время ≤ 2.5 мин</li>
+          <li><span class="font-semibold">Неделя 4 (31 окт–07 ноя):</span> алерты (Telegram/Webhook), README/плейбук, MTTR &lt; 10 мин</li>
+        </ol>
+      </div>
+      <div class="glass rounded-2xl p-6 shadow">
+        <h2 class="section-title">Риски и меры</h2>
+        <ul class="mt-3 list-disc list-inside text-sm leading-7">
+          <li>Изменения верстки — абстракции <em>findByLabel/Section</em>, smoke‑тесты</li>
+          <li>Анти‑бот — headful, рандомизация пауз, прокси‑пул, rate‑limit</li>
+          <li>Капча деградации — ручной фоллбек, лимиты, алерты</li>
+          <li>Локализация (PL/FR) — словари синонимов, частичные совпадения</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-6 pb-10 text-xs text-slate-500 text-center">
+      Обновлено: 9 октября 2025 · Версия: Roadmap v1.0
+    </footer>
+  </div>
+
+  <script>
+    // Chart data
+    const labels = [
+      '11–17 авг','18–24 авг','25–31 авг','01–07 сен','08–14 сен','15–21 сен','22–28 сен','29 сен–05 окт','06–09 окт'
+    ];
+
+    // Условные очки прогресса (PL/FR)
+    const dataPL =  [5,7,7,8,7,8,9,6,5];
+    const dataFR =  [0,0,0,0,0,0,2,4,3];
+
+    const ctx = document.getElementById('progressChart').getContext('2d');
+
+    const progressChart = new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels,
+        datasets: [
+          {
+            label: 'Poland',
+            data: dataPL,
+            tension: 0.35,
+            fill: false,
+            borderWidth: 2,
+            pointRadius: 3
+          },
+          {
+            label: 'France',
+            data: dataFR,
+            tension: 0.35,
+            fill: false,
+            borderWidth: 2,
+            pointRadius: 3
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: {
+            position: 'top'
+          },
+          tooltip: {
+            callbacks: {
+              label: function(ctx){
+                return ` ${ctx.dataset.label}: ${ctx.parsed.y} очков`;
+              }
+            }
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            ticks: { stepSize: 2 }
+          }
+        }
+      }
+    });
+
+    // Download chart as PNG
+    document.getElementById('downloadChartBtn').addEventListener('click', () => {
+      const url = progressChart.toBase64Image();
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'visa-bot-roadmap-chart.png';
+      a.click();
+    });
+
+    // Export whole page to PDF
+    document.getElementById('downloadPdfBtn').addEventListener('click', async () => {
+      const { jsPDF } = window.jspdf;
+      const page = document.body;
+      const canvas = await html2canvas(page, { scale: 2, useCORS: true, backgroundColor: '#f8fafc' });
+      const img = canvas.toDataURL('image/png');
+
+      const pdf = new jsPDF('p', 'mm', 'a4');
+      const pageWidth = pdf.internal.pageSize.getWidth();
+      const pageHeight = pdf.internal.pageSize.getHeight();
+
+      const imgWidth = pageWidth;
+      const imgHeight = canvas.height * (imgWidth / canvas.width);
+
+      let position = 0;
+      let heightLeft = imgHeight;
+
+      // Первая страница
+      pdf.addImage(img, 'PNG', 0, position, imgWidth, Math.min(imgHeight, pageHeight));
+      heightLeft -= pageHeight;
+      position = -pageHeight;
+
+      // Добавляем страницы, если контента больше одной страницы
+      while (heightLeft > 0) {
+        pdf.addPage();
+        position += pageHeight;
+        pdf.addImage(img, 'PNG', 0, -position, imgWidth, imgHeight);
+        heightLeft -= pageHeight;
+      }
+
+      pdf.save('visa-bot-roadmap.pdf');
+    });
+  </script>
+</body>
+</html>

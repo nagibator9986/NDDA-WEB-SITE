@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Государственная услуга — NDDA (редизайн)</title>
+  <meta name="description" content="Выдача заключения о безопасности, качестве и эффективности ЛС и МИ. Формы, перечни документов, основные требования, контакты.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar__row">
+      <div class="topbar__contacts">
+        <span class="tag">Call-центр: <strong>+7 (7172) 235 135</strong></span>
+        <span class="divider">|</span>
+        <span class="tag">Телефон доверия: <strong>+7 (7172) 235 131</strong></span>
+        <span class="divider hide-sm">|</span>
+        <a class="tag hide-sm" href="mailto:farm@dari.kz">farm@dari.kz</a>
+      </div>
+      <div class="topbar__lang">
+        <button class="lang active" data-lang="ru" aria-pressed="true">RU</button>
+        <button class="lang" data-lang="kz" aria-pressed="false">KZ</button>
+        <button class="lang" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="/">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__title">NDDA</span>
+      </a>
+      <nav class="nav" aria-label="Главная навигация">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="mainmenu">
+          <span class="sr-only">Меню</span>
+          <div class="hamburger" aria-hidden="true"></div>
+        </button>
+        <ul id="mainmenu" class="nav__list">
+          <li><a href="/">Главная</a></li>
+          <li><a href="#tabs">Услуга</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+          <li><a class="btn btn--ghost" href="https://www.ndda.kz/kabinet-dari" target="_blank" rel="noopener">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="https://www.ndda.kz" target="_blank" rel="noopener">Главная</a>
+      <span aria-hidden="true">/</span>
+      <strong>Государственная услуга</strong>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <h1>Государственная услуга</h1>
+        <p class="lead">
+          «Выдача заключения о безопасности, качестве и эффективности лекарственных средств и медицинских изделий».
+          Здесь собраны формы заявлений, перечни документов и основные требования — отдельно для ЛС и МИ.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#tabs">Перейти к материалам</a>
+          <a class="btn btn--soft" href="https://www.ndda.kz/category/pamyatka_po_okazaniyu_gos_uslugi" target="_blank" rel="noopener">Памятка</a>
+          <a class="btn btn--soft" href="https://www.ndda.kz/category/calculator" target="_blank" rel="noopener">Калькулятор стоимости</a>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="orb orb--lg"></div>
+        <div class="orb orb--md"></div>
+        <div class="orb orb--sm"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Актуальность -->
+  <section class="section">
+    <div class="container">
+      <div class="alert">
+        <div class="alert__title">Внимание: изменения в Правилах (08.09.2025)</div>
+        <div class="alert__body">
+          Приказом МЗ РК внесены изменения в Правила проведения экспертизы ЛС и МИ. Перед подачей документов проверьте актуальные требования.
+          <a class="link" href="https://www.ndda.kz/pages/werhbweb_1757334610" target="_blank" rel="noopener">Подробнее</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Вкладки: ЛС / МИ -->
+  <section id="tabs" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Материалы и требования</h2>
+        <p class="muted">Разделы оформлены раздельно для ЛС и для МИ</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Разделы госуслуги">
+        <button class="tab is-active" data-tab="ls" role="tab" aria-selected="true">Лекарственные средства</button>
+        <button class="tab" data-tab="mi" role="tab" aria-selected="false">Медицинские изделия</button>
+      </div>
+
+      <!-- ЛС -->
+      <div id="panel-ls" class="tabpanel is-active" role="tabpanel" aria-labelledby="ls">
+        <div class="card">
+          <h3>Основание оказания услуги</h3>
+          <p class="muted">
+            Услуга оказывается РГП на ПХВ «НЦЭЛС и МИ» на основании приказа и.о. Министра ЦРИАП РК от 31.01.2020 № 39/НҚ
+            «Об утверждении реестра государственных услуг» и в соответствии с приказом МЗ РК от 27.01.2021 № ҚР ДСМ-10
+            «Об утверждении Правил проведения экспертизы ЛС и МИ».
+          </p>
+          <div class="links">
+            <a class="btn btn--ghost" href="https://adilet.zan.kz/rus/docs/V2000019982" target="_blank" rel="noopener">Реестр госуслуг (Adilet)</a>
+          </div>
+        </div>
+
+        <div class="cards cards--grid3">
+          <a class="card doc" href="https://www.ndda.kz/upload/dari.kz/LS/zayavlenielsrus.docx" target="_blank" rel="noopener">
+            <h4>Заявление (ЛС)</h4><p>Форма заявления на проведение экспертизы лекарственного средства.</p>
+          </a>
+          <a class="card doc" href="https://www.ndda.kz/upload/dari.kz/LS/perechendoclsrus.docx" target="_blank" rel="noopener">
+            <h4>Перечень документов (производители РК)</h4><p>Перечень материалов для экспертизы отечественных производителей.</p>
+          </a>
+          <a class="card doc" href="https://www.ndda.kz/upload/dari.kz/LS/otdrus.docx" target="_blank" rel="noopener">
+            <h4>Перечень (формат ОТД/CTD)</h4><p>Комплект документов при подаче в формате Общего технического документа.</p>
+          </a>
+        </div>
+
+        <div class="cta">
+          <div class="cta__text">
+            <strong>Перечень основных требований (ЛС)</strong>
+            <div class="muted">Свод ключевых требований к оказанию госуслуги по ЛС.</div>
+          </div>
+          <a class="btn btn--primary" href="https://www.ndda.kz/upload/dari.kz/LS/perechen_LS.docx" target="_blank" rel="noopener">Скачать DOCX</a>
+        </div>
+      </div>
+
+      <!-- МИ -->
+      <div id="panel-mi" class="tabpanel" role="tabpanel" aria-labelledby="mi" hidden>
+        <div class="card">
+          <h3>Основание оказания услуги</h3>
+          <p class="muted">
+            Услуга оказывается РГП на ПХВ «НЦЭЛС и МИ» на основании приказа и.о. Министра ЦРИАП РК от 31.01.2020 № 39/НҚ
+            «Об утверждении реестра государственных услуг» и в соответствии с приказом МЗ РК от 27.01.2021 № ҚР ДСМ-10.
+          </p>
+          <div class="links">
+            <a class="btn btn--ghost" href="https://adilet.zan.kz/rus/docs/V2000019982" target="_blank" rel="noopener">Реестр госуслуг (Adilet)</a>
+          </div>
+        </div>
+
+        <div class="cards cards--grid3">
+          <a class="card doc" href="https://www.ndda.kz/upload/dari.kz/MI/zayavleniemirus.docx" target="_blank" rel="noopener">
+            <h4>Заявление (МИ)</h4><p>Форма заявления на проведение экспертизы медицинского изделия.</p>
+          </a>
+          <a class="card doc" href="https://www.ndda.kz/upload/dari.kz/MI/perechendocrusmi.docx" target="_blank" rel="noopener">
+            <h4>Перечень документов досье</h4><p>Перечень материалов регистрационного досье МИ для экспертизы.</p>
+          </a>
+        </div>
+
+        <div class="cta">
+          <div class="cta__text">
+            <strong>Перечень основных требований (МИ)</strong>
+            <div class="muted">Свод ключевых требований к оказанию госуслуги по МИ.</div>
+          </div>
+          <a class="btn btn--primary" href="https://www.ndda.kz/upload/dari.kz/MI/perechen_MI.docx" target="_blank" rel="noopener">Скачать DOCX</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contacts" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Контакты</h2>
+        <p class="muted">Официальные каналы связи по вопросам госуслуги</p>
+      </div>
+      <div class="contacts">
+        <div class="contacts__col">
+          <h3>E-mail</h3>
+          <ul class="list">
+            <li><a href="mailto:farm@dari.kz">farm@dari.kz</a> — официальные обращения/СМИ</li>
+            <li><a href="mailto:dogovor@dari.kz">dogovor@dari.kz</a> — вопросы заключения договора</li>
+          </ul>
+          <h3>Телефоны</h3>
+          <p><a href="tel:+77172235135">+7 (7172) 235-135</a> — единый Call-центр</p>
+          <p><a href="tel:+77172235131">+7 (7172) 235-131</a> — телефон доверия</p>
+        </div>
+        <div class="contacts__col">
+          <h3>Адрес</h3>
+          <p>010000, г. Астана, р-н Байқоныр, ул. А. Иманова, 13 (БЦ «Нурсаулет 2»)</p>
+          <p><a href="https://2gis.kz/astana" target="_blank" rel="noopener">Открыть в 2GIS</a></p>
+          <h3>График</h3>
+          <p>Пн–Пт: 08:00–17:30</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__row">
+      <div class="footer__brand">
+        <span class="logo__mark"></span>
+        <strong>РГП на ПХВ «НЦЭЛС и МИ»</strong>
+        <div class="muted">Министерство здравоохранения РК</div>
+      </div>
+      <nav class="footer__nav">
+        <a href="#tabs">Материалы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="footer__copy">© 2025 NDDA. Все права защищены.</div>
+    </div>
+  </footer>
+
+  <script src="assets/gosusluga.js"></script>
+</body>
+</html>

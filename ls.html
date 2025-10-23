@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Лекарственные средства — NDDA (редизайн страницы)</title>
+  <meta name="description" content="Лекарственные средства: экспертиза, КИ, инспекции, фармаконадзор, ценообразование, ЕАЭС, оценка качества, перевод, консультации, прейскурант.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/ls.css">
+</head>
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar__row">
+      <div class="topbar__contacts">
+        <span class="tag">Call-центр: <strong>+7 (7172) 235 135</strong></span>
+        <span class="divider">|</span>
+        <span class="tag">Телефон доверия: <strong>+7 (7172) 235 131</strong></span>
+        <span class="divider hide-sm">|</span>
+        <a class="tag hide-sm" href="mailto:farm@dari.kz">farm@dari.kz</a>
+      </div>
+      <div class="topbar__lang">
+        <button class="lang active" data-lang="ru" aria-pressed="true">RU</button>
+        <button class="lang" data-lang="kz" aria-pressed="false">KZ</button>
+        <button class="lang" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="/">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__title">NDDA</span>
+      </a>
+      <nav class="nav" aria-label="Главная навигация">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="mainmenu">
+          <span class="sr-only">Меню</span>
+          <div class="hamburger" aria-hidden="true"></div>
+        </button>
+        <ul id="mainmenu" class="nav__list">
+          <li><a href="/">Главная</a></li>
+          <li><a href="#quick">Порталы</a></li>
+          <li><a href="#sections">Разделы</a></li>
+          <li><a href="#docs">Документы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+          <li><a class="btn btn--ghost" href="https://www.ndda.kz/kabinet-dari" target="_blank" rel="noopener">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="https://www.ndda.kz" target="_blank" rel="noopener">Главная</a>
+      <span aria-hidden="true">/</span>
+      <strong>Лекарственные средства</strong>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <h1>Лекарственные средства</h1>
+        <p class="lead">
+          Единое окно NDDA по ЛС: экспертиза, клинические исследования, инспекции GxP, фармаконадзор,
+          референтные цены, оценка качества, процедуры ЕАЭС, перевод инструкций, консультации и прейскурант.
+        </p>
+        <div class="hero__actions">
+          <a href="#sections" class="btn btn--primary">К разделам</a>
+          <button class="btn btn--soft" id="openSearch">Найти услугу</button>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="orb orb--lg"></div>
+        <div class="orb orb--md"></div>
+        <div class="orb orb--sm"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Definition -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="def">
+        <h2 class="def__title">Что считается лекарственным средством</h2>
+        <p class="def__text">
+          Лекарственное средство — это вещество или комбинация веществ, которое контактирует с организмом человека и
+          применяется для лечения и профилактики, для восстановления/коррекции физиологических функций (через фармакологическое,
+          иммунологическое или метаболическое действие) либо для диагностики. <span class="muted">(краткое изложение определения с официальной страницы)</span>
+        </p>
+        <a class="def__src" href="https://www.ndda.kz/mainpage/ls" target="_blank" rel="noopener">Источник NDDA</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick links -->
+  <section id="quick" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Быстрые ссылки и порталы</h2>
+        <p class="muted">Часто используемые сервисы</p>
+      </div>
+      <div class="cards cards--portals">
+        <a class="card portal" href="https://expertise.ndda.kz" target="_blank" rel="noopener">
+          <h3>Портал «Экспертиза»</h3>
+          <p>Подача заявлений, договоры, видеоинструкции.</p>
+          <span class="arrow"></span>
+        </a>
+        <a class="card portal" href="https://register.ndda.kz" target="_blank" rel="noopener">
+          <h3>Госреестр ЛС</h3>
+          <p>Официальный реестр зарегистрированных ЛС.</p>
+          <span class="arrow"></span>
+        </a>
+        <a class="card portal" href="https://cena.dari.kz" target="_blank" rel="noopener">
+          <h3>Референтные цены</h3>
+          <p>Регистрация/перерегистрация цен на ЛС.</p>
+          <span class="arrow"></span>
+        </a>
+        <a class="card portal" href="https://obk.ndda.kz" target="_blank" rel="noopener">
+          <h3>Оценка качества</h3>
+          <p>Договоры, формы и подача заявок.</p>
+          <span class="arrow"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter -->
+  <section class="section section--sticky">
+    <div class="container filter">
+      <input id="filterInput" type="text" placeholder="Фильтр по разделам: «инспекция», «цена», «ЕАЭС», «перевод»…" />
+      <div class="filter__tags" role="tablist">
+        <button class="tag is-active" data-tag="all" role="tab" aria-selected="true">Все</button>
+        <button class="tag" data-tag="экспертиза" role="tab">Экспертиза</button>
+        <button class="tag" data-tag="ки" role="tab">КИ</button>
+        <button class="tag" data-tag="инспекции" role="tab">Инспекции</button>
+        <button class="tag" data-tag="цены" role="tab">Цены</button>
+        <button class="tag" data-tag="фармаконадзор" role="tab">Фармаконадзор</button>
+        <button class="tag" data-tag="качество" role="tab">Качество</button>
+        <button class="tag" data-tag="еаэс" role="tab">ЕАЭС</button>
+        <button class="tag" data-tag="перевод" role="tab">Перевод</button>
+        <button class="tag" data-tag="консультации" role="tab">Консультации</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sections -->
+  <section id="sections" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Разделы по ЛС</h2>
+        <p class="muted">Собраны все направления с короткими пояснениями</p>
+      </div>
+
+      <div class="cards cards--grid3" id="cardsGrid">
+        <!-- Экспертиза -->
+        <a class="card card--link" data-tags="экспертиза" href="https://www.ndda.kz/category/expertise_lek_sredstv" target="_blank" rel="noopener">
+          <h3>Экспертиза лекарственных средств</h3>
+          <p>Комплексная оценка безопасности, качества и эффективности; этапы: первичная, специализированная, лабораторные испытания.</p>
+          <span class="pill">Экспертиза</span>
+        </a>
+
+        <!-- КИ -->
+        <a class="card card--link" data-tags="ки экспертиза" href="https://www.ndda.kz/category/ex_klin_issled_lek_sredstv" target="_blank" rel="noopener">
+          <h3>Экспертиза материалов КИ</h3>
+          <p>Порядок оценки материалов клинических исследований по нац-процедуре и ЕАЭС, сроки и требования к пакету документов.</p>
+          <span class="pill">КИ</span>
+        </a>
+
+        <!-- Инспекция -->
+        <a class="card card--link" data-tags="инспекции gmp gcp glp gvp" href="https://www.ndda.kz/category/inspection" target="_blank" rel="noopener">
+          <h3>Инспекция (GxP)</h3>
+          <p>Инспекции на соответствие GLP/GCP/GMP и GVP, в т.ч. дистанционные при установленных обстоятельствах.</p>
+          <span class="pill">Инспекции</span>
+        </a>
+
+        <!-- Ценообразование -->
+        <a class="card card--link" data-tags="цены ценообразование" href="https://www.ndda.kz/category/cenoobrazovanie_na_lek_sredstva" target="_blank" rel="noopener">
+          <h3>Ценообразование</h3>
+          <p>Референтное ценообразование: подача заявлений через портал, перечень референтных стран, регламент и сроки.</p>
+          <span class="pill">Цены</span>
+        </a>
+
+        <!-- Фармаконадзор -->
+        <a class="card card--link" data-tags="фармаконадзор безопасность" href="https://www.ndda.kz/category/pharmakonadzora" target="_blank" rel="noopener">
+          <h3>Фармаконадзор</h3>
+          <p>Мониторинг безопасности, оценка соотношения польза-риск, инспекции системы фармаконадзора держателей РУ.</p>
+          <span class="pill">Фармаконадзор</span>
+        </a>
+
+        <!-- Оценка качества -->
+        <a class="card card--link" data-tags="качество экспертиза" href="https://www.ndda.kz/category/ocenka_kachestva_lek_sredstv" target="_blank" rel="noopener">
+          <h3>Оценка качества</h3>
+          <p>Оценка качества зарегистрированных ЛС и МИ, включая лабораторные испытания; договор на obk.ndda.kz.</p>
+          <span class="pill">Качество</span>
+        </a>
+
+        <!-- ЕАЭС -->
+        <a class="card card--link" data-tags="еаэс экспертиза" href="https://www.ndda.kz/category/eaess" target="_blank" rel="noopener">
+          <h3>ЕАЭС</h3>
+          <p>Регистрация/экспертиза по правилам ЕАЭС и правовому порталу ЕЭК.</p>
+          <span class="pill">ЕАЭС</span>
+        </a>
+
+        <!-- Перевод -->
+        <a class="card card--link" data-tags="перевод инструкции макеты" href="https://www.ndda.kz/category/perevod_instrukcii_na_gos_yazyk_ls" target="_blank" rel="noopener">
+          <h3>Перевод инструкций (гос. язык)</h3>
+          <p>Проверка соответствия перевода ИМП/ОХЛП, макетов упаковок, терминологический глоссарий, образцы и прейскурант.</p>
+          <span class="pill">Перевод</span>
+        </a>
+
+        <!-- Консультации -->
+        <a class="card card--link" data-tags="консультации экспертиза" href="https://www.ndda.kz/category/konsultacionnye_uslugi_ls" target="_blank" rel="noopener">
+          <h3>Консультационные услуги</h3>
+          <p>Научные и предрегистрационные консультации до подачи заявления; порядок, формы и оплата.</p>
+          <span class="pill">Консультации</span>
+        </a>
+
+        <!-- Прейскурант -->
+        <a class="card card--link" data-tags="цены прейскурант" href="https://www.ndda.kz/category/preiskurant_cen_ls" target="_blank" rel="noopener">
+          <h3>Прейскурант цен</h3>
+          <p>Актуальные прейскуранты на технологические виды деятельности (испытания, инспекции, обучение и др.).</p>
+          <span class="pill">Цены</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Docs & NPA -->
+  <section id="docs" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Документы и НПА</h2>
+        <p class="muted">Подборка ключевых регламентов из соответствующих разделов</p>
+      </div>
+      <div class="docs">
+        <a class="doc" href="https://adilet.zan.kz" target="_blank" rel="noopener">Кодекс РК «О здоровье народа…»</a>
+        <a class="doc" href="https://adilet.zan.kz/rus/docs/V2100002205" target="_blank" rel="noopener">Правила экспертизы ЛС и МИ (№ ҚР ДСМ-10, 27.01.2021)</a>
+        <a class="doc" href="https://adilet.zan.kz/rus/docs/V2000021896" target="_blank" rel="noopener">Правила фармаконадзора и мониторинга (№ ҚР ДСМ-320/2020)</a>
+        <a class="doc" href="https://docs.eaeunion.org" target="_blank" rel="noopener">Правила регистрации ЛС ЕАЭС (ЕЭК)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacts -->
+  <section id="contacts" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Контакты</h2>
+        <p class="muted">Общие контакты NDDA (оперативная связь)</p>
+      </div>
+      <div class="contacts">
+        <div class="contacts__col">
+          <h3>Call-центр</h3>
+          <p><a href="tel:+77172235135">+7 (7172) 235 135</a></p>
+          <h3>Телефон доверия</h3>
+          <p><a href="tel:+77172235131">+7 (7172) 235 131</a></p>
+          <h3>E-mail</h3>
+          <ul class="list">
+            <li><a href="mailto:farm@dari.kz">farm@dari.kz</a> — общие вопросы/СМИ</li>
+            <li><a href="mailto:portal@dari.kz">portal@dari.kz</a> — техподдержка порталов</li>
+          </ul>
+        </div>
+        <div class="contacts__col">
+          <h3>Адрес</h3>
+          <p>Астана, ул. А. Иманова, 13 (БЦ «Нурсаулет 2»)</p>
+          <h3>Часы работы</h3>
+          <p>Пн–Пт: 08:00–17:30</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__row">
+      <div class="footer__brand">
+        <span class="logo__mark"></span>
+        <strong>РГП на ПХВ «НЦЭЛС и МИ»</strong>
+        <div class="muted">Министерство здравоохранения РК</div>
+      </div>
+      <nav class="footer__nav">
+        <a href="#quick">Порталы</a>
+        <a href="#sections">Разделы</a>
+        <a href="#docs">Документы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="footer__copy">
+        © 2025 NDDA. Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Поиск (диалог) -->
+  <dialog id="searchDialog" class="search">
+    <form method="dialog" class="search__panel" role="search">
+      <input id="searchInput" type="text" class="search__input" placeholder="Найти: услугу, реестр, портал…" />
+      <div id="searchResults" class="search__results" role="listbox" aria-label="Результаты"></div>
+      <div class="search__actions">
+        <button class="btn btn--soft" value="cancel">Закрыть</button>
+        <button class="btn btn--primary" value="ok">Искать</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="assets/ls.js"></script>
+</body>
+</html>

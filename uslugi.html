@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Услуги — NDDA (редизайн)</title>
+  <meta name="description" content="Полный перечень услуг NDDA: экспертиза ЛС и МИ, КИ, оценка качества, фармаконадзор, референтные цены, инспекции, обучение, переводы и др.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Подключаем ваш общий стиль -->
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar__row">
+      <div class="topbar__contacts">
+        <span class="tag">Call-центр: <strong>+7 (7172) 235 135</strong></span>
+        <span class="divider">|</span>
+        <span class="tag">Телефон доверия: <strong>+7 (7172) 235 131</strong></span>
+        <span class="divider hide-sm">|</span>
+        <a class="tag hide-sm" href="mailto:farm@dari.kz">farm@dari.kz</a>
+      </div>
+      <div class="topbar__lang">
+        <button class="lang active" data-lang="ru" aria-pressed="true">RU</button>
+        <button class="lang" data-lang="kz" aria-pressed="false">KZ</button>
+        <button class="lang" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="/">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__title">NDDA</span>
+      </a>
+      <nav class="nav" aria-label="Главная навигация">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="mainmenu">
+          <span class="sr-only">Меню</span>
+          <div class="hamburger" aria-hidden="true"></div>
+        </button>
+        <ul id="mainmenu" class="nav__list">
+          <li><a href="/">Главная</a></li>
+          <li><a href="#about">Об услугах</a></li>
+          <li><a href="#list">Перечень услуг</a></li>
+          <li><a href="#letters">Образцы писем</a></li>
+          <li><a class="btn btn--ghost" href="https://www.ndda.kz/kabinet-dari" target="_blank" rel="noopener">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Хлебные крошки -->
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="https://www.ndda.kz" target="_blank" rel="noopener">Главная</a>
+      <span aria-hidden="true">/</span>
+      <strong>Услуги</strong>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <h1>Услуги NDDA</h1>
+        <p class="lead">
+          Экспертиза и оценка качества ЛС и МИ, клинические и доклинические исследования, фармаконадзор,
+          референтное ценообразование, инспекции GxP/ЕАЭС, консультации, переводы, обучение — всё в одном окне.
+        </p>
+        <div class="hero__actions">
+          <a href="#list" class="btn btn--primary">К перечню</a>
+          <button class="btn btn--soft" id="openSearch">Быстрый поиск</button>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="orb orb--lg"></div>
+        <div class="orb orb--md"></div>
+        <div class="orb orb--sm"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Об услугах -->
+  <section id="about" class="section section--alt">
+    <div class="container">
+      <div class="def">
+        <h2 class="def__title">Об услугах NDDA</h2>
+        <p class="def__text">
+          Национальный центр экспертизы лекарственных средств и медицинских изделий участвует в ключевых этапах
+          жизненного цикла ЛС и МИ (доклинические/клинические исследования, экспертиза, оценка качества) и выполняет
+          сопутствующие функции по фармацевтическим инспекциям, фармаконадзору и регулированию цен.
+        </p>
+        <a class="def__src" href="https://www.ndda.kz/category/uslugi" target="_blank" rel="noopener">Источник: NDDA — «Услуги»</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Быстрые порталы -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Часто используемые порталы</h2>
+        <p class="muted">Быстрые переходы в официальные сервисы</p>
+      </div>
+      <div class="cards cards--portals">
+        <a class="card portal" href="https://expertise.ndda.kz" target="_blank" rel="noopener">
+          <h3>Портал «Экспертиза»</h3>
+          <p>Подача заявлений, договоры, видеоинструкции.</p><span class="arrow"></span>
+        </a>
+        <a class="card portal" href="https://register.ndda.kz" target="_blank" rel="noopener">
+          <h3>Госреестр ЛС</h3>
+          <p>Официальная база зарегистрированных ЛС.</p><span class="arrow"></span>
+        </a>
+        <a class="card portal" href="https://cena.dari.kz" target="_blank" rel="noopener">
+          <h3>Референтные цены</h3>
+          <p>Регистрация и перерегистрация цен.</p><span class="arrow"></span>
+        </a>
+        <a class="card portal" href="https://obk.ndda.kz" target="_blank" rel="noopener">
+          <h3>Оценка качества</h3>
+          <p>Договоры, формы, подача заявок.</p><span class="arrow"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Переключатель / поиск -->
+  <section class="section section--sticky">
+    <div class="container filter">
+      <input id="filterInput" type="text" placeholder="Фильтр по услугам: «инспекция», «цены», «ЕАЭС», «перевод»…"/>
+      <div class="filter__tags" role="tablist">
+        <button class="tag is-active" data-tag="all" role="tab" aria-selected="true">Все</button>
+        <button class="tag" data-tag="экспертиза" role="tab">Экспертиза</button>
+        <button class="tag" data-tag="качество" role="tab">Качество</button>
+        <button class="tag" data-tag="ки" role="tab">КИ</button>
+        <button class="tag" data-tag="доклинические" role="tab">Доклинические</button>
+        <button class="tag" data-tag="инспекции" role="tab">Инспекции</button>
+        <button class="tag" data-tag="фармаконадзор" role="tab">Фармаконадзор</button>
+        <button class="tag" data-tag="цены" role="tab">Цены</button>
+        <button class="tag" data-tag="перевод" role="tab">Перевод</button>
+        <button class="tag" data-tag="обучение" role="tab">Обучение</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Перечень услуг -->
+  <section id="list" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Перечень услуг</h2>
+        <p class="muted">Монопольные функции и технологически связанные работы</p>
+      </div>
+
+      <div class="cards cards--grid3" id="cardsGrid">
+
+        <!-- Монопольные функции -->
+        <article class="card service" data-tags="экспертиза качество лс ми">
+          <h3>Экспертиза ЛС и МИ</h3>
+          <p>Оценка безопасности, качества и эффективности в соответствии с НПА.</p>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://adilet.zan.kz" target="_blank" rel="noopener">Прейскурант/НПА</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="качество лс ми">
+          <h3>Оценка качества ЛС и МИ (зарегистрированных в РК)</h3>
+          <p>Лабораторные испытания и экспертная оценка качества продукции.</p>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://adilet.zan.kz" target="_blank" rel="noopener">Прейскурант/НПА</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="ки экспертиза лс">
+          <h3>Экспертиза материалов для КИ ЛС</h3>
+          <p>Рассмотрение материалов для проведения клинических исследований.</p>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://adilet.zan.kz" target="_blank" rel="noopener">Прейскурант/НПА</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="ми клинико-техническое обоснование качество">
+          <h3>Оценка ОТХ и КТО МИ</h3>
+          <p>Оптимальные тех. характеристики и клинико-техническое обоснование медицинских изделий.</p>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://adilet.zan.kz" target="_blank" rel="noopener">Прейскурант/НПА</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="фармаконадзор безопасность мониторинг лс ми">
+          <h3>Пострегистрационный мониторинг (фармаконадзор)</h3>
+          <p>Оценка соотношения «польза-риск» для ЛС и МИ.</p>
+        </article>
+
+        <!-- Технологически связанные функции -->
+        <article class="card service" data-tags="доклинические биоэквивалентность исследования">
+          <h3>Доклинические (неклинические) исследования</h3>
+          <p>В т.ч. биоаналитическая часть испытаний на биоэквивалентность ЛС.</p>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/dari.kz/Preiskurant/pril1.pdf" target="_blank" rel="noopener">Прейскурант (Прил. 1)</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="фармаконадзор инспекции">
+          <h3>Инспекция системы фармаконадзора держателей РУ ЛС</h3>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/ndda/ls/preiskurant_cen/2r.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="консультации экспертиза лс ми">
+          <h3>Консультационные услуги по экспертизе ЛС и МИ</h3>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/ndda/ls/concultciya/price_cons_ru.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="цены ценообразование лс">
+          <h3>Референтное ценообразование</h3>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/ndda/ls/preiskurant_cen/prliozhenie_4-21.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="журнал публикации">
+          <h3>Издание специализированного журнала</h3>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/ndda/ls/preiskurant_cen/5r.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="перевод инструкции макеты упаковок">
+          <h3>Перевод ИМП/МИ и макетов упаковок на гос. язык</h3>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/ndda/ls/preiskurant_cen/7r.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="испытания бады косметика анализ состава">
+          <h3>Испытания ЛС/МИ/БАД/косметики на выявление ЛС в составе</h3>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/ndda/ls/preiskurant_cen/8r.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="ми экспертиза принадлежности">
+          <h3>Экспертиза принадлежности продукции к МИ</h3>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/ndda/ls/preiskurant_cen/9r.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="еаэс инспекции gmp gdp glp gcp">
+          <h3>Фармацевтическая инспекция в рамках ЕАЭС</h3>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/ndda/ls/preiskurant_cen/10r.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="ми еаэс инспекции">
+          <h3>Инспекция медицинских изделий в рамках ЕАЭС</h3>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/ndda/ls/preiskurant_cen/11r.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="инспекции glp gcp gmp вне рк">
+          <h3>Инспекция на соответствие GLP/GCP/GMP (субъекты вне РК)</h3>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/ndda/ls/preiskurant_cen/price_rus_13_310823.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="ми производство инспекция мониторинг">
+          <h3>Инспекция производственных площадок МИ</h3>
+          <p>Первичное, плановое, внеплановое инспектирование в период регистрации/мониторинга.</p>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/ndda/ls/preiskurant_cen/pril12.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+        <article class="card service" data-tags="обучение мероприятия">
+          <h3>Обучающие мероприятия по обращению ЛС и МИ</h3>
+          <div class="service__links">
+            <a class="btn btn--ghost" href="https://www.ndda.kz/upload/dari.kz/Preiskurant/pril1.pdf" target="_blank" rel="noopener">Прейскурант</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Образцы писем -->
+  <section id="letters" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Образцы писем для работы с заявителями</h2>
+        <p class="muted">DOCX-шаблоны NDDA (21 шт.)</p>
+      </div>
+      <div class="docs docs--letters">
+        <!-- Ссылки на шаблоны: по номеру N — прямая ссылка /upload/ndda/pismaobrazcy/N.docx -->
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/1.docx"  target="_blank" rel="noopener">1) Выдача архивных материалов</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/2.docx"  target="_blank" rel="noopener">2) Перевод на гос. язык</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/3.docx"  target="_blank" rel="noopener">3) Предоставление доп. материалов по экспертизе ЛС (МИ)</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/4.docx"  target="_blank" rel="noopener">4) Приостановление экспертизы ЛС (МИ)</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/5.docx"  target="_blank" rel="noopener">5) Проведение инспекции</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/6.docx"  target="_blank" rel="noopener">6) Продление сроков экспертизы ЛС (МИ)</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/7.docx"  target="_blank" rel="noopener">7) Расчёт образцов</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/8.docx"  target="_blank" rel="noopener">8) Редактирование сведений на сайте</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/9.docx"  target="_blank" rel="noopener">9) Сдача регистрационного досье ЛС (МИ)</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/10.docx" target="_blank" rel="noopener">10) Снятие с экспертных работ ЛС (МИ)</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/11.docx" target="_blank" rel="noopener">11) Согласование данных на сайте</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/12.docx" target="_blank" rel="noopener">12) Стадия экспертизы ЛС (МИ)</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/13.docx" target="_blank" rel="noopener">13) Обучение</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/14.docx" target="_blank" rel="noopener">14) Отчёт по безопасности (PSUR)</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/15.docx" target="_blank" rel="noopener">15) Отчёт по безопасности (SIOMS)</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/16.docx" target="_blank" rel="noopener">16) Оценка качества (отбор с рынка)</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/17.docx" target="_blank" rel="noopener">17) Возврат денежных средств</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/18.docx" target="_blank" rel="noopener">18) Вопросы аналитической экспертизы</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/19.docx" target="_blank" rel="noopener">19) Вопросы ценообразования</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/20.docx" target="_blank" rel="noopener">20) Карты сообщений о нежелательных явлениях (ЛС/МИ)</a>
+        <a class="doc" href="https://www.ndda.kz/upload/ndda/pismaobrazcy/21.docx" target="_blank" rel="noopener">21) Проведение исследований</a>
+      </div>
+
+      <p class="muted" style="margin-top:.75rem">
+        Полный список и пояснения смотрите также на официальной странице: 
+        <a href="https://www.ndda.kz/category/uslugi_obrazcy_pisem" target="_blank" rel="noopener">NDDA — «Образцы писем»</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__row">
+      <div class="footer__brand">
+        <span class="logo__mark"></span>
+        <strong>РГП на ПХВ «НЦЭЛС и МИ»</strong>
+        <div class="muted">Министерство здравоохранения РК</div>
+      </div>
+      <nav class="footer__nav">
+        <a href="#about">Об услугах</a>
+        <a href="#list">Перечень</a>
+        <a href="#letters">Образцы писем</a>
+      </nav>
+      <div class="footer__copy">© 2025 NDDA. Все права защищены.</div>
+    </div>
+  </footer>
+
+  <!-- Диалог поиска -->
+  <dialog id="searchDialog" class="search">
+    <form method="dialog" class="search__panel" role="search">
+      <input id="searchInput" type="text" class="search__input" placeholder="Найти услугу, прейскурант или шаблон письма…"/>
+      <div id="searchResults" class="search__results" role="listbox" aria-label="Результаты"></div>
+      <div class="search__actions">
+        <button class="btn btn--soft" value="cancel">Закрыть</button>
+        <button class="btn btn--primary" value="ok">Искать</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="assets/uslugi.js"></script>
+</body>
+</html>
